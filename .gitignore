@@ -1,0 +1,5 @@
+.env
+*.pcap
+*.csv
+alert.json
+__pycache__/
